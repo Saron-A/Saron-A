@@ -1,16 +1,17 @@
 ## Hi, I am Saron Abebe
      - A Software Engineering Student and aspiring full-stack web developer
 
-💻 I focus on building clean, responsive front-end applications using **HTML**, **CSS**, **JavaScript**, and **React**, with growing experience in back-end tools.
+💻 I build clean, responsive, and user-friendly applications using **HTML**, **CSS**, **JavaScript**, and **React**, with growing expertise in back-end development and full-stack workflows.
 
-🚀 Projects I've worked on:
-- 🛒 A React Shopping Cart App with dynamic state management
-- 📚 A Book Downloader App using the Google Books API
-- 🍼 A Daycare Website
-- 🧠 A React-Native To-do app (mobile prototype)
-- ✍️ A personal Poetry Blog where I combine design with creativity
+🚀 **Projects I've worked on:**
 
-🎯 I’m passionate about accessible design, meaningful UX, and building tools that reflect creativity and solve real-life problems.
+- 🛒 **React Shopping Cart App** – dynamic state management and routing  
+- 📚 **Book Downloader App** – integrates the Google Books API  
+- 💸 **EqubPay** – a community savings tracker (React prototype + mobile version in React Native)  
+- ✍️ **Poetry Corner Webapp** – combines classic aesthetics with functional UX  
+
+🎯 I'm passionate about **accessible design**, **meaningful user experiences**, and building tools that blend creativity with real-world problem-solving.
+
 
 🔭 Currently learning: Full-stack development (Node.js and Express) and Mobile App Development using React Native.  
 📫 Let’s connect! [Portfolio](https://saron-a-github-io.onrender.com/)
