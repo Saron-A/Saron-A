@@ -1,6 +1,6 @@
-### Hi 👋, I'm Saron Abebe  
+                        ### Hi 👋, I'm Saron Abebe  
 
-A passionate Software Engineering student @AASTU  
+               -- A passionate Software Engineering student @AASTU  
 
 💻 Building clean, responsive, and user-focused applications  
 
@@ -10,10 +10,7 @@ A passionate Software Engineering student @AASTU
 
 👯 I’m looking to collaborate on impactful web and mobile applications  
 
-🤝 I’m looking for help with designing scalable backend systems and real-world project ideas  
-
-👨‍💻 All of my projects are available at  
-https://github.com/Saron-A  
+🤝 I’m looking for help with designing scalable backend systems and real-world project ideas   
 
 💬 Ask me about React, JavaScript, REST APIs, and building responsive UI  
 
