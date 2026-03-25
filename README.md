@@ -1,19 +1,30 @@
-## Hi, I am Saron Abebe
-     - A Software Engineering Student and aspiring full-stack web developer
+Hi 👋, I'm Saron Abebe  
+A passionate Software Engineering student @AASTU  
 
-💻 I build clean, responsive, and user-friendly applications using **HTML**, **CSS**, **JavaScript**, and **React**, with growing expertise in back-end development and full-stack workflows.
+💻 Building clean, responsive, and user-focused applications  
 
-🚀 **Projects I've worked on:**
+🔭 I’m currently working on full-stack and mobile app projects (React Native & Node.js)  
 
-- 🛒 **React Shopping Cart App** – dynamic state management and routing  
-- 📚 **Book Downloader App** – integrates the Google Books API  
-- 💸 **EqubPay** – a community savings tracker (React prototype + mobile version in React Native)  
-- ✍️ **Poetry Corner Webapp** – combines classic aesthetics with functional UX  
+🌱 I’m currently deepening my knowledge in backend development (Node.js, Express, APIs) and mobile development with React Native  
 
-🎯 I'm passionate about **accessible design**, **meaningful user experiences**, and building tools that blend creativity with real-world problem-solving.
+👯 I’m looking to collaborate on impactful web and mobile applications  
+
+🤝 I’m looking for help with designing scalable backend systems and real-world project ideas  
+
+👨‍💻 All of my projects are available at  
+https://github.com/Saron-A  
+
+💬 Ask me about React, JavaScript, REST APIs, and building responsive UI  
 
 
-🔭 Currently learning: Full-stack development (Node.js and Express) and Mobile App Development using React Native.  
+---
+
+### 🧠 About Me
+
+I’m an early-intermediate developer with a strong foundation in frontend development, currently expanding into backend systems and mobile applications. I enjoy building meaningful digital experiences that combine clean design, functional logic, and real-world impact. 
+
+I’m especially interested in creating applications that reflect **culture, creativity, and practical value**, while growing into a well-rounded full-stack and mobile developer.
+ 
 📫 Let’s connect! [Portfolio](https://saron-a-github-io.onrender.com/)
 
 
